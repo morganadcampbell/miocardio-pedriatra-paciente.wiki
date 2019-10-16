@@ -1,4 +1,3 @@
-### Bem-vindo ao projeto MiocardioPediatra!
 Nesta página, falaremos um pouco sobre o projeto e as equipes.
 ***
 
