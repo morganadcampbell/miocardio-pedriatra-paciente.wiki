@@ -7,7 +7,7 @@ A equipe que está à frente no desenvolvimento é composta por seis integrantes
 
 ### Aplicação para médicos [(repositório)](https://github.com/PedroAlvesV/miocardio-pediatra-medico)
 * [Leonardo Pereira](https://github.com/LeonardoPereiraa)
-* [Lucas de Castro](https://github.com/ldcastro9)
+* [Lucas de Castro](https://github.com/lclopes)
 * [**Pedro Alves**](https://github.com/PedroAlvesV) (Gerente)
 
 ### Aplicação para pacientes [(repositório)](https://github.com/rafaeldcampbell/miocardio-pedriatra-paciente)
