@@ -20,3 +20,7 @@ A estrutura que adotamos é fortemente apoiada no **gitflow**, apesar de contar 
     2. Todas as novas funcionalidades (de outras versões) serão desenvolvidas em novas *branches* **Feature** e seguiram o mesmo processo descrito anteriormente.
 4. Após validada com o cliente, a **Release** será mesclada à **Master**.
     1. Caso seja necessário, todas as correções posteriores desta *release* deverão ser atualizadas não somente na **Release** correspondente, mas também na **Master** e **Develop**.
+
+***
+### Observações
+1. Dado que o projeto não estará em produção até o final do desenvolvimento, o uso de branches para hotfix pareceu pouco necessário.
