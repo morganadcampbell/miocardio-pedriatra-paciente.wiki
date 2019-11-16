@@ -21,6 +21,14 @@ A estrutura que adotamos é fortemente apoiada no **gitflow**, apesar de contar 
 4. Após validada com o cliente, a **Release** será mesclada à **Master**.
     1. Caso seja necessário, todas as correções posteriores desta *release* deverão ser atualizadas não somente na **Release** correspondente, mas também na **Master** e **Develop**.
 
+### *Controle e testes*
+Para manter o controle de qualidade do código, cada *pull request* submetido é revisado pelo gerente do repositório; os *pull requests* são associados a *issues*, facilitando a revisão crítica do conteúdo submetido. Antes de se dar prosseguimento aos testes, é realizado um rápido **teste de fumaça**, executando a aplicação já com as modificações feitas.
+
+Para cada tarefa, deve-se, também, submeter **testes de unidade** que permitam avaliar o correto funcionamento dos métodos desenvolvidos. Procura-se desenvolver ao menos um teste para cada unidade expressiva do programa, ou seja, todos os métodos excetuando os de apoio, como *getter*, *setter* e outros. Devem estar inclusos, também, alguns testes de integração que permitam verificar a correta comunicação entre os métodos.
+
+Para cada nova submissão, todos os novos e antigos testes devem ser executados com **aprovação unânime**; caso haja alguma reprovação, o *pull request* é recusado e só será integrado à branch principal com a aprovação.
+
+
 ***
 ### Observações
 1. Dado que o projeto não estará em produção até o final do desenvolvimento, o uso de branches para hotfix pareceu pouco necessário.
